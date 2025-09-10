@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodwagon | Responsive, Ecommerce & Business Template</title>
+  <link rel="icon" href="/images/favicons/favicon.ico">
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-white">
+
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3 md:py-4 gap-4">
+
+      <!-- Logo -->
+      <div class="flex items-center space-x-2 md:translate-x-32">
+        <img src="/images/favicons/favicon.ico" alt="Logo Foodwagon" class="h-9 w-auto">
+        <p class="text-secondary font-bold text-2xl">
+          food<span class="text-primary">waGon</span>
+        </p>
+      </div>
+
+      <!-- Bouton burger (mobile uniquement) -->
+      <button id="menu-toggle" class="md:hidden p-2 rounded focus:outline-none focus:ring-2 focus:ring-primary">
+        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <!-- Contenu desktop (inchangé) -->
+      <div class="hidden md:flex md:items-center md:gap-6">
+        <!-- Bloc localisation -->
+        <div>
+          <p class="text-gray-600 text-sm">
+            <span class="inline-flex items-end text-end gap-1">
+              <span class="font-bold">Deliver to:</span>
+              <svg class="h-6 w-6 text-[#FFB30E]" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+              </svg>
+              Current Location <span class="font-bold">Mirpur 1 Bus Stand, Dhaka</span>
+            </span>
+          </p>
+        </div>
+
+        <!-- Barre de recherche + bouton login -->
+        <div class="flex items-center gap-2">
+          <div class="relative sm:w-64">
+            <input type="text" placeholder="Rechercher"
+              class="pl-10 pr-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary w-full" />
+            <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+              <svg class="h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </span>
+          </div>
+
+          <button
+            class="flex items-center justify-center gap-2 bg-white px-4 py-2 rounded font-bold text-primary shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)] transition">
+            <svg class="h-5 w-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z" />
+            </svg>
+            Login
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu mobile avec tes éléments -->
+    <div id="mobile-menu" class="md:hidden hidden flex-col bg-white shadow-md px-4 py-3 space-y-4">
+      <!-- Bloc localisation -->
+      <div>
+        <p class="text-gray-600 text-sm">
+          <span class="inline-flex items-end text-end gap-1">
+            <span class="font-bold">Deliver to:</span>
+            <svg class="h-6 w-6 text-[#FFB30E]" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+            </svg>
+            Current Location <span class="font-bold">Mirpur 1 Bus Stand, Dhaka</span>
+          </span>
+        </p>
+      </div>
+
+      <!-- Barre de recherche -->
+      <div class="relative w-full">
+        <input type="text" placeholder="Rechercher"
+          class="pl-10 pr-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary w-full" />
+        <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+          <svg class="h-5 w-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+        </span>
+      </div>
+
+      <!-- Bouton login -->
+      <button
+        class="flex items-center justify-center gap-2 bg-white px-4 py-2 rounded font-bold text-primary shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)] transition w-full">
+        <svg class="h-5 w-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z" />
+        </svg>
+        Login
+      </button>
+    </div>
+  </header>
+
+  <script>
+    const toggleBtn = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    toggleBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+
+  <!-- Hero -->
+  <div
+    class="bg-[url('/images/Icones/11.png')] bg-no-repeat bg-cover  w-full flex items-center mt-[65px] min-h-[71vh] overflow-hidden">
+    <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 px-6 sm:px-12 md:px-24 w-full">
+
+      <!-- Texte -->
+      <div
+        class="flex flex-col gap-y-6 max-w-full md:max-w-[500px] justify-end translate-x-0 md:translate-x-40 -translate-y-0 md:-translate-y-10">
+        <h1 class="text-3xl sm:text-4xl md:text-[58px] md:leading-[3rem] font-black text-white">
+          Are you starving?
+        </h1>
+        <p class="text-[#504F4F] text-lg sm:text-xl md:text-[18px] font-bold">
+          Within a few clicks, find meals that are accessible near you
+        </p>
+
+        <div class="bg-white rounded-lg p-4 flex flex-col gap-4 w-full max-w-[1200px] mx-auto">
+          <div class="flex flex-wrap gap-2">
+            <button id="deliveryBtn"
+              class="flex items-center gap-2 px-4 py-2 rounded-md font-semibold transition-colors duration-200 bg-[#F8B188] text-orange-600">
+              <img src="./images/Icon.png" alt="Delivery" /> Delivery
+            </button>
+            <button id="pickupBtn"
+              class="flex items-center gap-2 px-4 py-2 rounded-md font-semibold text-gray-600 transition-colors duration-200">
+              <img src="./images/Icon sac.png" alt="Pickup" /> Pickup
+            </button>
+          </div>
+
+          <div class="flex flex-col sm:flex-row w-full gap-1 rounded">
+            <div class="relative flex-1">
+              <input type="text" placeholder="Enter Your Address"
+                class="pl-10 pr-4 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary w-full" />
+              <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                <svg class="h-5 w-5 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                </svg>
+              </span>
+            </div>
+            <button
+              class="bg-secondary hover:bg-red-900 text-white px-6 py-2 rounded-r-lg font-semibold transition-colors duration-200">
+              Find Food
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="flex justify-center md:justify-end translate-x-0 md:-translate-x-32">
+        <img src="/images/gallery/hero-header.png" alt="Delicious Food"
+          class="w-full max-w-[500px] h-auto object-cover transition-transform duration-300 ease-in-out hover:-translate-y-0 translate-y-10 md:translate-y-20">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Section 2 -->
+
+  <div class="relative w-full bg-white flex items-center justify-center py-6 text-black px-4 min-h-[11vh] mt-10">
+
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      <div class="rounded-lg overflow-hidden w-[260px]">
+        <div class="relative">
+          <img src="./images/gallery/discount-item-1.png" alt="Flat Hill Slingback"
+            class="w-full h-64 object-cover rounded-lg">
+          <div class="absolute bottom-0 left-0 bg-primary text-white font-bold px-5 py-6 rounded-lg">
+            <span class="text-2xl">15%</span> <span class="text-sm">Off</span>
+          </div>
+        </div>
+        <div class="p-4 flex flex-col items-start gap-2">
+          <button class="font-bold text-gray-800 text-left">
+            Greys Vage
+          </button>
+          <button class="text-red-500 bg-orange-100 px-4 py-2 rounded-lg font-bold text-[15px]">
+            6 days Remaining
+          </button>
+        </div>
+      </div>
+
+      <div class="rounded-lg overflow-hidden w-[260px]">
+        <div class="relative">
+          <img src="./images/gallery/discount-item-2.png" alt="Flat Hill Slingback"
+            class="w-full h-64 object-cover rounded-lg">
+          <div class="absolute bottom-0 left-0 bg-primary text-white font-bold px-5 py-6 rounded-lg">
+            <span class="text-2xl">10%</span> <span class="text-sm">Off</span>
+          </div>
+        </div>
+        <div class="p-4 flex flex-col items-start gap-2">
+          <button class="font-bold text-gray-800 text-left">
+            Greys Vage
+          </button>
+          <button class="text-red-500 bg-orange-100 px-4 py-2 rounded-lg font-bold text-[15px]">
+            6 days Remaining
+          </button>
+        </div>
+      </div>
+
+      <div class="rounded-lg overflow-hidden w-[260px]">
+        <div class="relative">
+          <img src="./images/gallery/discount-item-3.png" alt="Flat Hill Slingback"
+            class="w-full h-64 object-cover rounded-lg">
+          <div class="absolute bottom-0 left-0 bg-primary text-white font-bold px-5 py-6 rounded-lg">
+            <span class="text-2xl">25%</span> <span class="text-sm">Off</span>
+          </div>
+        </div>
+        <div class="p-4 flex flex-col items-start gap-2">
+          <button class="font-bold text-gray-800 text-left">
+            Greys Vage
+          </button>
+          <button class="text-red-500 bg-orange-100 px-4 py-2 rounded-lg font-bold text-[15px]">
+            7 days Remaining
+          </button>
+        </div>
+      </div>
+
+      <div class="rounded-lg overflow-hidden w-[260px]">
+        <div class="relative">
+          <img src="./images/gallery/discount-item-4.png" alt="Flat Hill Slingback"
+            class="w-full h-64 object-cover rounded-lg">
+          <div class="absolute bottom-0 left-0 bg-primary text-white font-bold px-5 py-6 rounded-lg">
+            <span class="text-2xl">20%</span> <span class="text-sm">Off</span>
+          </div>
+        </div>
+        <div class="p-4 flex flex-col items-start gap-2">
+          <button class="font-bold text-gray-800 text-left">
+            Greys Vage
+          </button>
+          <button class="text-red-500 bg-orange-100 px-4 py-2 rounded-lg font-bold text-[15px]">
+            8 days Remaining
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 3 -->
+
+  <div class="bg-gradient-to-b from-[#FEE0A0] to-white py-12">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-secondary">
+        How does it work
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+
+        <div class="flex flex-col items-center gap-4">
+          <img src="./images/gallery/location.png" alt="Select location"
+            class="drop-shadow-[0_0_35px_rgba(253,186,116,0.9)]">
+
+          <h3 class="font-bold text-lg">Select location</h3>
+          <p class="text-gray-600 text-sm">
+            Choose the location where your food will be delivered.
+          </p>
+        </div>
+
+
+
+        <!-- Étape 2 -->
+        <div class="flex flex-col items-center gap-4">
+          <img src="./images/gallery/order.png" alt="Choose order" class="drop-shadow-[0_0_35px_rgba(253,186,116,0.9)]">
+          <h3 class="font-bold text-lg">Choose order</h3>
+          <p class="text-gray-600 text-sm">
+            Check over hundreds of menus to pick your favorite food.
+          </p>
+        </div>
+
+        <!-- Étape 3 -->
+        <div class="flex flex-col items-center gap-4">
+          <img src="./images/gallery/pay.png" alt="Pay advanced" class="drop-shadow-[0_0_35px_rgba(253,186,116,0.9)]">
+          <h3 class="font-bold text-lg">Pay advanced</h3>
+          <p class="text-gray-600 text-sm">
+            It's quick, safe, and simple. Select several methods of payment.
+          </p>
+        </div>
+
+        <!-- Étape 4 -->
+        <div class="flex flex-col items-center gap-4">
+          <img src="./images/gallery/meals.png" alt="Enjoy meals" class="drop-shadow-[0_0_35px_rgba(253,186,116,0.9)]">
+          <h3 class="font-bold text-lg">Enjoy meals</h3>
+          <p class="text-gray-600 text-sm">
+            Food is made and delivered directly to your home.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="max-w-7xl mx-auto px-4 mt-36">
+    <h2 class="text-center text-2xl font-bold mb-12">Popular items</h2>
+
+    <div class="relative">
+      <!-- Carrousel -->
+      <div id="carousel"
+        class="grid grid-flow-col auto-cols-max sm:auto-cols-[250px] gap-4 overflow-x-auto sm:overflow-hidden scroll-smooth snap-x snap-mandatory transition-all duration-500 ease-in-out px-4 sm:px-0">
+
+        <!-- Carte 1 -->
+        <div
+          class="card flex flex-col items-center bg-white rounded-lg overflow-hidden w-[80vw] sm:w-[250px] snap-start">
+          <img src="./images/gallery/cheese-burger.png" alt="Cheese Burger"
+            class="w-full h-64 object-contain rounded-lg">
+          <div class="p-4 text-left">
+            <h3 class="font-semibold">Cheese Burger</h3>
+            <div class="flex items-center gap-1 text-sm text-gray-500">
+              <svg class="h-5 w-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+              </svg>
+              <span class="text-primary">Burger Arena</span>
+            </div>
+            <p class="font-bold">$3.88</p>
+            <div class="flex justify-center">
+              <button
+                class="mt-3 w-60 bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-all duration-300">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div
+          class="card flex flex-col items-center bg-white rounded-lg overflow-hidden w-[80vw] sm:w-[250px] snap-start">
+          <img src="./images/gallery/toffes-cake.png" alt="Toffe’s Cake" class="w-full h-64 object-contain rounded-lg">
+          <div class="p-4 text-left">
+            <h3 class="font-semibold">Toffe’s Cake</h3>
+            <div class="flex items-center gap-1 text-sm text-gray-500">
+              <svg class="h-5 w-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+              </svg>
+              <span class="text-primary">Top Sticks</span>
+            </div>
+            <p class="font-bold">$4.00</p>
+            <div class="flex justify-center">
+              <button
+                class="mt-3 w-60 bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-all duration-300">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 3 -->
+        <div
+          class="card flex flex-col items-center bg-white rounded-lg overflow-hidden w-[80vw] sm:w-[250px] snap-start">
+          <img src="./images/gallery/dancake.png" alt="Dancake" class="w-full h-64 object-contain rounded-lg">
+          <div class="p-4 text-left">
+            <h3 class="font-semibold">Dancake</h3>
+            <div class="flex items-center gap-1 text-sm text-gray-500">
+              <svg class="h-5 w-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+              </svg>
+              <span class="text-primary">Cake World</span>
+            </div>
+            <p class="font-bold">$1.99</p>
+            <div class="flex justify-center">
+              <button
+                class="mt-3 w-60 bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-all duration-300">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 4 -->
+        <div
+          class="card flex flex-col items-center bg-white rounded-lg overflow-hidden w-[80vw] sm:w-[250px] snap-start">
+          <img src="./images/gallery/crispy-sandwitch.png" alt="Crispy Sandwich"
+            class="w-full h-64 object-contain rounded-lg">
+          <div class="p-4 text-left">
+            <h3 class="font-semibold">Crispy Sandwich</h3>
+            <div class="flex items-center gap-1 text-sm text-gray-500">
+              <svg class="h-5 w-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+              </svg>
+              <span class="text-primary">Fastfood Dine</span>
+            </div>
+            <p class="font-bold">$3.00</p>
+            <div class="flex justify-center">
+              <button
+                class="mt-3 w-60 bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-all duration-300">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 5 -->
+        <div
+          class="card flex flex-col items-center bg-white rounded-lg overflow-hidden w-[80vw] sm:w-[250px] snap-start">
+          <img src="./images/gallery/thai-soup.png" alt="Thai Soup" class="w-full h-64 object-contain rounded-lg">
+          <div class="p-4 text-left">
+            <h3 class="font-semibold">Thai Soup</h3>
+            <div class="flex items-center gap-1 text-sm text-gray-500">
+              <svg class="h-5 w-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+              </svg>
+              <span class="text-primary">Foody Man</span>
+            </div>
+            <p class="font-bold">$2.79</p>
+            <div class="flex justify-center">
+              <button
+                class="mt-3 w-60 bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-all duration-300">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boutons navigation (Desktop uniquement) -->
+      <button id="prev"
+        class="hidden sm:flex absolute top-1/2 -left-6 transform -translate-y-1/2 text-white w-14 h-14 rounded-full items-center justify-center shadow-lg md:-translate-x-20 bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] hover:scale-110 transition-transform duration-300">‹</button>
+      <button id="next"
+        class="hidden sm:flex absolute top-1/2 -right-6 transform -translate-y-1/2 text-white w-14 h-14 rounded-full items-center justify-center shadow-lg md:translate-x-20 bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] hover:scale-110 transition-transform duration-300">›</button>
+    </div>
+
+    <script>
+      const carousel = document.getElementById("carousel");
+      const next = document.getElementById("next");
+      const prev = document.getElementById("prev");
+
+      function getCardWidth() {
+        const card = carousel.querySelector(".card");
+        return card ? card.offsetWidth + 16 : 270; // largeur carte + gap
+      }
+
+      next?.addEventListener("click", () => {
+        carousel.scrollBy({ left: getCardWidth(), behavior: "smooth" });
+      });
+
+      prev?.addEventListener("click", () => {
+        carousel.scrollBy({ left: -getCardWidth(), behavior: "smooth" });
+      });
+    </script>
+
+
+    <div class="max-w-7xl mx-auto px-4 py-10">
+      <!-- Title -->
+      <h2 class="text-2xl font-bold text-center mb-8 overflow-hidden">Featured Restaurants</h2>
+
+      <!-- Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/food-world.png" alt="Foodworld" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z">
+                  </path>
+                </svg>
+                20% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z">
+                  </path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start"> <!-- pousse tout à gauche -->
+              <img src="./images/gallery/food-world-logo.png" alt="logo" class="w-12 h-12">
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">Foodworld</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">46</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-orange-100 text-Accent text-sm font-medium px-4 py-2 rounded-full">Opens
+              tomorrow</span>
+          </div>
+
+        </div>
+
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/pizza-hub.png" alt="Pizzahub" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 
+          211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 
+          18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 
+          64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z"></path>
+                </svg>
+                10% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,
+          8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,
+          1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,
+          16V256l58,42.5A16,16,0,0,1,348.49,321Z"></path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start"> <!-- pousse à gauche -->
+              <img src="./images/gallery/pizzahub-logo.png" alt="logo" class="w-12 h-12"> <!-- logo agrandi -->
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">Pizzahub</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">40</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-orange-100 text-Accent text-sm font-medium px-4 py-2 rounded-full">
+              Opens tomorrow
+            </span>
+          </div>
+        </div>
+
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/donuts-hut.png" alt="Donuts Hut" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z">
+                  </path>
+                </svg>
+                15% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z">
+                  </path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start"> <!-- pousse tout à gauche -->
+              <img src="./images/gallery/donuts-hut-logo.png" alt="logo" class="w-12 h-12"> <!-- logo agrandi -->
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">Donuts Hut</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">20</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-green-100 text-green-600 text-sm font-medium px-4 py-2 rounded-full">Open
+              Now</span>
+          </div>
+        </div>
+
+
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/donuthut.png" alt="Donuts Hut" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z">
+                  </path>
+                </svg>
+                15% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z">
+                  </path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start">
+              <img src="./images/gallery/donut-hut-logo.png" alt="logo" class="w-12 h-12"> <!-- logo agrandi -->
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">Donuts Hut</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">20</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-green-100 text-green-600 text-sm font-medium px-4 py-2 rounded-full">
+              Open Now
+            </span>
+          </div>
+        </div>
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/ruby-tuesday.png" alt="Donuts Hut" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z">
+                  </path>
+                </svg>
+                10% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z">
+                  </path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start">
+              <img src="./images/gallery/ruby-tuesday-logo.png" alt="logo" class="w-12 h-12">
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">Donuts Hut</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">26</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-green-100 text-green-600 text-sm font-medium px-4 py-2 rounded-full">
+              Open Now
+            </span>
+          </div>
+        </div>
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/kuakata.png" alt="Donuts Hut" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z">
+                  </path>
+                </svg>
+                25% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z">
+                  </path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start">
+              <img src="./images/gallery/kuakata-logo.png" alt="logo" class="w-12 h-12">
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">kuakata Chicken</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">53</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-green-100 text-green-600 text-sm font-medium px-4 py-2 rounded-full">
+              Open Now
+            </span>
+          </div>
+        </div>
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/red-square.png" alt="Donuts Hut" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z">
+                  </path>
+                </svg>
+                10% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z">
+                  </path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start">
+              <img src="./images/gallery/red-square-logo.png" alt="logo" class="w-12 h-12">
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">Red Square</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">45</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-green-100 text-green-600 text-sm font-medium px-4 py-2 rounded-full">
+              Open Now
+            </span>
+          </div>
+        </div>
+
+        <div class="bg-white overflow-hidden relative">
+          <div class="relative">
+            <img src="./images/gallery/taco-bell.png" alt="Donuts Hut" class="w-full h-52 object-cover rounded-2xl">
+            <div class="absolute top-3 left-3 flex space-x-2">
+              <span class="bg-Accent text-white text-sm px-3 py-1 rounded-md flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M0 252.118V48C0 21.49 21.49 0 48 0h204.118a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882L293.823 497.941c-18.745 18.745-49.137 18.745-67.882 0L14.059 286.059A48 48 0 0 1 0 252.118zM112 64c-26.51 0-48 21.49-48 48s21.49 48 48 48 48-21.49 48-48-21.49-48-48-48z">
+                  </path>
+                </svg>
+                15% off
+              </span>
+              <span class="bg-primary text-white text-sm px-3 py-1 rounded-md flex items-center gap-1 ml-2 mr-1">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 512 512">
+                  <path
+                    d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z">
+                  </path>
+                </svg>
+                <span>Fast</span>
+              </span>
+            </div>
+          </div>
+          <div class="p-5 -translate-x-5">
+            <div class="flex items-center space-x-3 justify-start">
+              <img src="./images/gallery/taco-bell-logo.png" alt="logo" class="w-12 h-12">
+              <div class="flex flex-col">
+                <span class="font-semibold text-lg">Taco Bell</span>
+                <div class="flex items-center text-yellow-500 text-base mt-1">
+                  ⭐ <span class="ml-1 text-gray-700 font-medium">35</span>
+                </div>
+              </div>
+            </div>
+            <span class="mt-3 inline-block bg-green-100 text-green-600 text-sm font-medium px-4 py-2 rounded-full">
+              Open Now
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="flex justify-center mt-10 ">
+        <button
+          class="bg-Accent text-white px-10 py-2 rounded-lg font-medium shadow hover:bg-orange-500 transition bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E]">
+          View All >
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="w-full bg-[#FEFAF1] min-h-[41vh]">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4 space-y-3 md:space-y-0 px-4">
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-900 md:translate-x-16 text-center md:text-left px-4">Search by
+        Food</h2>
+      <div class="flex items-center space-x-2">
+        <span class="text-sm md:text-base text-gray-800 font-medium">View All</span>
+        <button
+          class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] flex items-center justify-center shadow-md hover:opacity-90">
+          <span class="text-white text-base md:text-lg font-bold">&lt;</span>
+        </button>
+        <button
+          class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] flex items-center justify-center shadow-md hover:opacity-90">
+          <span class="text-white text-base md:text-lg font-bold">&gt;</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-x-2 gap-y-4 px-4">
+      <div class="flex flex-col items-center">
+        <div class="w-28 h-28 sm:w-30 sm:h-30 md:w-32 md:h-32 rounded-full overflow-hidden shadow">
+          <img src="/images/gallery/search-pizza.png" alt="Pizza" class="w-full h-full object-cover" />
+        </div>
+        <span class="mt-1 text-sm md:text-base font-medium text-gray-900">Pizza</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="w-28 h-28 sm:w-30 sm:h-30 md:w-32 md:h-32 rounded-full overflow-hidden shadow">
+          <img src="/images/gallery/burger.png" alt="Burger" class="w-full h-full object-cover" />
+        </div>
+        <span class="mt-1 text-sm md:text-base font-medium text-gray-900">Burger</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="w-28 h-28 sm:w-30 sm:h-30 md:w-32 md:h-32 rounded-full overflow-hidden shadow">
+          <img src="/images/gallery/noodles.png" alt="Noodles" class="w-full h-full object-cover" />
+        </div>
+        <span class="mt-1 text-sm md:text-base font-medium text-gray-900">Noodles</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="w-28 h-28 sm:w-30 sm:h-30 md:w-32 md:h-32 rounded-full overflow-hidden shadow">
+          <img src="/images/gallery/sub-sandwich.png" alt="Sub-sandwich" class="w-full h-full object-cover" />
+        </div>
+        <span class="mt-1 text-sm md:text-base font-medium text-gray-900">Sub-sandwich</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="w-28 h-28 sm:w-30 sm:h-30 md:w-32 md:h-32 rounded-full overflow-hidden shadow">
+          <img src="/images/gallery/chowmein.png" alt="Chowmein" class="w-full h-full object-cover" />
+        </div>
+        <span class="mt-1 text-sm md:text-base font-medium text-gray-900">Chowmein</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="w-28 h-28 sm:w-30 sm:h-30 md:w-32 md:h-32 rounded-full overflow-hidden shadow">
+          <img src="/images/gallery/steak.png" alt="Steak" class="w-full h-full object-cover" />
+        </div>
+        <span class="mt-1 text-sm md:text-base font-medium text-gray-900">Steak</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-[#FEEFD0] min-h-[41vh] flex items-center justify-center px-4">
+    <div
+      class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-center justify-items-center bg-white rounded-[24px] w-full max-w-[1000px] h-auto py-6 gap-y-6">
+
+      <!-- Bloc 1 -->
+      <div class="grid grid-cols-[auto_1fr] items-center gap-[12px]">
+        <img src="./images/icons/discounts.png" class="w-[100px] h-auto">
+        <span
+          class="text-[28px] font-bold font-sans bg-gradient-to-r from-[#f58220] to-[#ffb347] bg-clip-text text-transparent">
+          Daily<br>Discounts
+        </span>
+      </div>
+
+      <!-- Bloc 2 avec barre courte -->
+      <div class="relative grid grid-cols-[auto_1fr] items-center gap-[12px] pl-6">
+        <!-- Barre -->
+        <div class="absolute left-0 top-1/2 -translate-y-1/2 w-px h-[40px] bg-gray-300"></div>
+        <img src="./images/icons/live-tracking.png" class="w-[100px] h-auto">
+        <span
+          class="text-[28px] font-bold font-sans bg-gradient-to-r from-[#f58220] to-[#ffb347] bg-clip-text text-transparent">
+          Live<br>Tracing
+        </span>
+      </div>
+
+      <!-- Bloc 3 avec barre courte -->
+      <div class="relative grid grid-cols-[auto_1fr] items-center gap-[12px] pl-6">
+        <!-- Barre -->
+        <div class="absolute left-0 top-1/2 -translate-y-1/2 w-px h-[40px] bg-gray-300"></div>
+        <img src="./images/icons/quick-delivery.png" class="w-[100px] h-auto">
+        <span
+          class="text-[28px] font-bold font-sans bg-gradient-to-r from-[#f58220] to-[#ffb347] bg-clip-text text-transparent">
+          Quick<br>Delivery
+        </span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section Install App -->
+  <div
+    class="min-h-[41vh] bg-[url('/images/illustrations/Curve.svg')] bg-no-repeat bg-cover bg-top grid grid-cols-1 md:grid-cols-2 bg-[#FEEFD0]">
+    <!-- Colonne 1 -->
+    <div class="flex justify-center md:justify-start md:translate-x-52">
+      <img src="./images/gallery/phone-cta-one.png" alt="Phone 1" class="w-56 sm:w-72 md:w-[400px] z-10">
+    </div>
+
+    <!-- Colonne 2 -->
+    <div class="text-center lg:text-left flex flex-col justify-start md:translate-x-0 px-4 md:px-0 mt-6 md:mt-0">
+      <h2
+        class="text-2xl sm:text-3xl lg:text-4xl font-bold bg-gradient-to-r from-[#FFAE00] to-[#FF8A00] bg-clip-text text-transparent">
+        Install the app
+      </h2>
+
+      <p class="text-gray-600 max-w-md text-sm sm:text-base mt-3 mx-auto lg:mx-0">
+        It’s never been easier to order food. Look for the
+        <br class="hidden sm:block"> finest discounts and you’ll be
+        lost in a world of
+        <br class="hidden sm:block"> delectable food.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mt-5">
+        <a href="#">
+          <img src="./images/gallery/google-play.svg" alt="Google Play"
+            class="h-12 text-primary shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)]">
+        </a>
+        <a href="#">
+          <img src="./images/gallery/app-store.svg" alt="App Store"
+            class="h-12 text-primary shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)]">
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sections Produits -->
+  <div class="bg-white p-6 md:p-10 max-w-6xl mx-auto space-y-12">
+
+    <!-- Section Sandwiches -->
+    <div
+      class="rounded-xl shadow-lg flex flex-col md:flex-row items-stretch overflow-hidden border border-gray-200 min-h-[51vh]">
+      <div
+        class="w-full md:w-2/5 p-6 md:p-10 flex flex-col items-center md:items-start text-center md:text-start md:translate-y-10">
+        <div class="flex-grow flex flex-col items-center md:items-start justify-start space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-gray-700 leading-snug">
+            Best deals
+            <span class="bg-gradient-to-r from-[#FFAE00] to-[#FF8A00] bg-clip-text text-transparent">Crispy</span>
+            <br>
+            <span class="bg-gradient-to-r from-[#FFAE00] to-[#FF8A00] bg-clip-text text-transparent">Sandwiches</span>
+          </h2>
+          <p class="text-sm sm:text-base md:text-lg text-gray-700">
+            Enjoy the large size of sandwiches. Complete perfect slice of sandwiches.
+          </p>
+        </div>
+        <button
+          class="mt-6 md:mt-auto mb-6 sm:mb-10 h-12 w-full sm:w-[350px] text-white font-semibold rounded focus:outline-none focus:ring-2 focus:ring-yellow-400 transition duration-300 bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)]">
+          PROCEED TO ORDER
+        </button>
+      </div>
+      <div class="w-full md:w-3/5 h-56 sm:h-64 md:h-auto">
+        <img src="images/gallery/crispy-sandwiches.png" alt="Crispy Sandwiches" class="w-full h-full object-cover">
+      </div>
+    </div>
+
+    <!-- Section Fried Chicken -->
+    <div
+      class="rounded-xl shadow-lg flex flex-col md:flex-row-reverse items-stretch overflow-hidden min-h-[51vh] border border-gray-200">
+      <div
+        class="w-full md:w-2/5 p-6 md:p-10 flex flex-col items-center md:items-start justify-start text-center md:text-start md:translate-y-10 space-y-4">
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-700 leading-snug">
+          Celebrate parties <br>
+          with <span class="bg-gradient-to-r from-[#FFAE00] to-[#FF8A00] bg-clip-text text-transparent">Fried
+            Chicken</span>
+        </h2>
+        <p class="text-sm sm:text-base md:text-lg text-gray-700">
+          Get the best fried chicken smeared with a lip smacking lemon hot flavor. Check out best deals for fried
+          chicken.
+        </p>
+        <button
+          class="mt-6 md:mt-auto mb-6 sm:mb-10 h-12 w-full sm:w-[350px] text-white font-semibold rounded focus:outline-none focus:ring-2 focus:ring-yellow-400 transition duration-300 bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)]">
+          PROCEED TO ORDER
+        </button>
+      </div>
+      <div class="w-full md:w-3/5 h-56 sm:h-64 md:h-auto">
+        <img src="images/gallery/fried-chicken.png" alt="Fried Chicken" class="w-full h-full object-cover">
+      </div>
+    </div>
+
+    <!-- Section Pizza -->
+    <div
+      class="rounded-xl shadow-lg flex flex-col md:flex-row items-stretch overflow-hidden border border-gray-200 min-h-[51vh]">
+      <div
+        class="w-full md:w-2/5 p-6 md:p-10 flex flex-col items-center md:items-start text-center md:text-start md:translate-y-10">
+        <div class="flex-grow flex flex-col items-center md:items-start justify-start space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-gray-700 leading-snug">
+            Wanna eat hot & spicy
+            <span class="bg-gradient-to-r from-[#FFAE00] to-[#FF8A0E] bg-clip-text text-transparent">Pizza?</span>
+          </h2>
+          <p class="text-sm sm:text-base md:text-lg text-gray-700">
+            Pair up with a friend and enjoy the hot and crispy pizza pops. Try it with the best deals.
+          </p>
+        </div>
+        <button
+          class="mt-6 md:mt-auto mb-6 sm:mb-10 h-12 w-full sm:w-[350px] text-white font-semibold rounded focus:outline-none focus:ring-2 focus:ring-yellow-400 transition duration-300 bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)]">
+          PROCEED TO ORDER
+        </button>
+      </div>
+      <div class="w-full md:w-3/5 h-56 sm:h-64 md:h-auto">
+        <img src="images/gallery/pizza.png" alt="Pizza" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+
+
+
+  <div
+    class="min-h-[41vh] bg-[url('/images/gallery/cta-two-bg.png')] bg-no-repeat bg-cover flex flex-col md:flex-row items-center md:items-start">
+    <h1 class="text-[32px] leading-[2.5rem] md:text-[50px] md:leading-[3rem] font-black text-white 
+             md:translate-x-[410px] text-center md:text-left">
+      Are you ready to order with <br>
+      <span class="block md:flex md:translate-x-52">the best deals?</span>
+    </h1>
+
+    <button class="mt-6 md:mt-auto mb-6 md:mb-10 h-12 w-full sm:w-[350px] text-white font-semibold rounded bg-[#F15E28] justify-center items-center flex 
+           md:-translate-x-[85px]">
+      PROCEED TO ORDER
+    </button>
+  </div>
+
+  <div class="bg-gray-900 py-12 flex flex-col items-center justify-center">
+    <div class="w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-semibold tracking-tight text-Whithen text-start">
+        Our top cities
+      </h2>
+
+      <div class="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-5 text-center min-h-[25vh]">
+        <!-- Colonne 1 -->
+        <ul class="space-y-3 text-justify">
+          <li><a href="#" class="text-Whithen">San Francisco</a></li>
+          <li><a href="#" class="text-Whithen">Miami</a></li>
+          <li><a href="#" class="text-Whithen">San Diego</a></li>
+          <li><a href="#" class="text-Whithen">East Bay</a></li>
+          <li><a href="#" class="text-Whithen">Long Beach</a></li>
+        </ul>
+
+        <!-- Colonne 2 -->
+        <ul class="space-y-3 text-justify">
+          <li><a href="#" class="text-Whithen">Los Angeles</a></li>
+          <li><a href="#" class="text-Whithen">Washington DC</a></li>
+          <li><a href="#" class="text-Whithen">Seattle</a></li>
+          <li><a href="#" class="text-Whithen">Portland</a></li>
+          <li><a href="#" class="text-Whithen">Nashville</a></li>
+        </ul>
+
+        <!-- Colonne 3 -->
+        <ul class="space-y-3 text-justify">
+          <li><a href="#" class="text-Whithen">New York City</a></li>
+          <li><a href="#" class="text-Whithen">Orange County</a></li>
+          <li><a href="#" class="text-Whithen">Atlanta</a></li>
+          <li><a href="#" class="text-Whithen">Charlotte</a></li>
+          <li><a href="#" class="text-Whithen">Denver</a></li>
+        </ul>
+
+        <!-- Colonne 4 -->
+        <ul class="space-y-3 text-justify">
+          <li><a href="#" class="text-Whithen">Chicago</a></li>
+          <li><a href="#" class="text-Whithen">Phoenix</a></li>
+          <li><a href="#" class="text-Whithen">Las Vegas</a></li>
+          <li><a href="#" class="text-Whithen">Sacramento</a></li>
+          <li><a href="#" class="text-Whithen">Oklahoma City</a></li>
+        </ul>
+
+        <!-- Colonne 5 -->
+        <ul class="space-y-3 text-justify">
+          <li><a href="#" class="text-Whithen">Columbus</a></li>
+          <li><a href="#" class="text-Whithen">New Mexico</a></li>
+          <li><a href="#" class="text-Whithen">Albuquerque</a></li>
+          <li><a href="#" class="text-Whithen">Sacramento</a></li>
+          <li><a href="#" class="text-Whithen">New Orleans</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+  </div>
+
+
+  <div class="bg-gray-900 text-white px-6 py-10 md:px-20">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+
+      <!-- Company -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Company</h3>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-white">About us</a></li>
+          <li><a href="#" class="hover:text-white">Team</a></li>
+          <li><a href="#" class="hover:text-white">Careers</a></li>
+          <li><a href="#" class="hover:text-white">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Contact</h3>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-white">Help & Support</a></li>
+          <li><a href="#" class="hover:text-white">Partner with us</a></li>
+          <li><a href="#" class="hover:text-white">Ride with us</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Legal</h3>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+          <li><a href="#" class="hover:text-white">Refund & Cancellation</a></li>
+          <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white">Cookie Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Subscribe -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+
+        <!-- Custom icons -->
+        <div class="flex space-x-3 mb-4">
+          <img src="./images/Icones/1.png" class="w-4 h-4">
+          <img src="./images/Icones/2.png" class="w-4 h-4">
+          <img src="./images/Icones/3.png" class="w-4 h-4">
+        </div>
+
+
+        <!-- Newsletter -->
+        <p class="text-sm mb-2">Receive exclusive offers in your mailbox</p>
+        <div class="flex max-w-sm w-full gap-3">
+          <div class="relative flex-1">
+            <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 8l9 6 9-6M21 8v10a2 2 0 01-2 2H5a2 2 0 01-2-2V8m0 0l9 6 9-6" />
+              </svg>
+            </span>
+            <input type="email" placeholder="Your email"
+              class="w-full rounded-lg pl-10 pr-3 py-2 bg-white text-black focus:outline-none border border-gray-300"
+              aria-label="Email address" />
+          </div>
+          <button
+            class="px-4 py-2 text-white font-semibold rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 transition duration-300 bg-gradient-to-b from-[#FFBA26] to-[#FF9A0E] shadow-[0_0_15px_rgba(255,179,14,0.3)] hover:shadow-[0_0_25px_rgba(255,179,14,0.45)]">
+            Subscribe
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-10 border-t border-gray-700 pt-6 text-gray-400 flex flex-col md:flex-row justify-between text-sm">
+      <p>All rights reserved <strong class="font-semibold text-gray-100">© Your Company 2021</strong></p>
+      <p>Made with 💛 <strong class="text-gray-100 font-semibold">by Themewagon</strong></p>
+    </div>
+  </div>
+
+
+</body>
+
+</html>
